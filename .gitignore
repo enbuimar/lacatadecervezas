@@ -1,0 +1,17 @@
+﻿# Symfony / PHP
+/vendor/
+/var/
+/.env.local
+/.env.*.local
+/phpunit.xml
+/.phpunit.result.cache
+
+# Composer
+composer.phar
+
+# IDE / OS
+/.idea/
+/.vscode/
+*.swp
+.DS_Store
+Thumbs.db
